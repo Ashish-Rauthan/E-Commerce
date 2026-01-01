@@ -1,0 +1,7 @@
+[26-Aug-2025 18:52:54 Asia/Kolkata] Add to Cart Exception on line 103: Required data is missing or a file upload error occurred.
+[26-Aug-2025 18:53:58 Asia/Kolkata] Add to Cart Exception on line 103: Required data is missing or a file upload error occurred.
+[26-Aug-2025 18:59:54 Asia/Kolkata] Add to Cart Exception on line 103: Required data is missing or a file upload error occurred.
+[26-Aug-2025 19:00:41 Asia/Kolkata] Add to Cart Exception on line 103: Required data is missing or a file upload error occurred.
+[26-Aug-2025 19:04:02 Asia/Kolkata] Add to Cart Exception on line 103: Required data is missing or a file upload error occurred.
+[01-Sep-2025 22:31:13 Asia/Kolkata] PHP Warning:  Undefined array key "totalPrice" in /home/u837340452/domains/lightpink-dragonfly-628120.hostingersite.com/public_html/model_back.php on line 167
+[01-Sep-2025 22:31:13 Asia/Kolkata] Add to Cart Exception on line 172: Column 'price' cannot be null
